@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Tesla Model 3 Facelift Revealed",
+    "date": "2025-05-10",
+    "category": "New Car",
+    "content": "Tesla unveils the new Model 3 with major design changes, improved aerodynamics, and an updated interior. Enhanced range and performance upgrades are expected."
+  },
+  {
+    "id": 2,
+    "title": "Toyota Corolla Review",
+    "date": "2025-04-28",
+    "category": "Review",
+    "content": "The 2025 Toyota Corolla offers great value and reliability with enhanced safety features. It continues to be a top choice for budget-conscious drivers."
+  },
+  {
+    "id": 3,
+    "title": "Fuel Prices Drop",
+    "date": "2025-04-22",
+    "category": "Market",
+    "content": "National fuel prices drop for the third week in a row, benefiting car owners and encouraging longer weekend travel plans."
+  },
+  {
+    "id": 4,
+    "title": "BMW iX5 Hydrogen SUV in Testing",
+    "date": "2025-04-18",
+    "category": "Innovation",
+    "content": "BMW announces global road tests for its hydrogen-powered iX5 SUV, aiming for sustainable zero-emission driving in colder climates."
+  },
+  {
+    "id": 5,
+    "title": "2025 Honda Civic Hatchback Unveiled",
+    "date": "2025-04-15",
+    "category": "New Car",
+    "content": "Honda has unveiled the refreshed 2025 Civic Hatchback, featuring sportier styling, hybrid options, and upgraded infotainment systems."
+  },
+  {
+    "id": 6,
+    "title": "Used Car Market Stabilizes",
+    "date": "2025-04-10",
+    "category": "Market",
+    "content": "After months of volatility, the used car market is showing signs of stabilization, with prices leveling off and inventory increasing."
+  },
+  {
+    "id": 7,
+    "title": "Lucid Air Sapphire Sets New EV Benchmark",
+    "date": "2025-04-05",
+    "category": "Performance",
+    "content": "Lucid Motors’ high-performance Air Sapphire model sets a new standard for electric sedans, featuring over 1,200 hp and 0-100 km/h in under 2 seconds."
+  },
+  {
+    "id": 8,
+    "title": "Ford Announces EV Battery Factory in Australia",
+    "date": "2025-04-02",
+    "category": "Industry",
+    "content": "Ford plans to invest $2 billion in a new EV battery manufacturing facility in Victoria, creating over 2,500 jobs and boosting local supply chains."
+  },
+  {
+    "id": 9,
+    "title": "Volvo XC90 Earns 5-Star Safety Rating Again",
+    "date": "2025-03-30",
+    "category": "Safety",
+    "content": "For the fourth year in a row, Volvo’s XC90 has earned a 5-star safety rating in Euro NCAP testing, confirming its reputation as one of the safest SUVs."
+  },
+  {
+    "id": 10,
+    "title": "Car Subscription Services Gain Popularity",
+    "date": "2025-03-28",
+    "category": "Trend",
+    "content": "More drivers are opting for monthly car subscriptions, allowing flexible access to different vehicles without long-term ownership."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Tesla's Latest EV",
+    "content": "Tesla has released a new electric vehicle model with enhanced battery life.",
+    "brand": "Tesla",
+    "type": "SUV",
+    "author": "abc",
+    "likes": 3
+  },
+  {
+    "title": "BMW iX5 Hydrogen Test Drive",
+    "content": "BMW's hydrogen vehicle is currently in pilot trials across Europe.",
+    "brand": "BMW",
+    "type": "Sedan",
+    "author": "bmw_fan",
+    "likes": 2
+  },
+  {
+    "title": "Audi RS6 Performance Launch",
+    "content": "Audi's new RS6 offers both family comfort and supercar power.",
+    "brand": "Audi",
+    "type": "Sports",
+    "author": "audi_lover",
+    "likes": 5
+  }
+]
